@@ -1,0 +1,34 @@
+{
+  "name": "omp-theme-cycle",
+  "version": "1.0.0",
+  "description": "Cycle oh-my-pi (omp) TUI themes with configurable keyboard shortcuts.",
+  "keywords": [
+    "pi-package",
+    "theme",
+    "theme-switcher",
+    "keyboard-shortcut"
+  ],
+  "homepage": "https://github.com/jerviscui/omp-theme-cycle#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jerviscui/omp-theme-cycle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jerviscui/omp-theme-cycle/issues"
+  },
+  "license": "MIT",
+  "author": "jerviscui",
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "omp": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  }
+}
