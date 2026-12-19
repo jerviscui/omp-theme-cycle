@@ -47,6 +47,8 @@ Chords that omp reserves (for example `Ctrl+C`, `Ctrl+P`, `Shift+Tab`, `Alt+M`) 
 
 ## Compatibility
 
+omp-only. It uses omp's theme/settings APIs (`@oh-my-pi/pi-coding-agent`, `ctx.ui.getAllThemes`, `modes/settings`) that base pi does not provide, so it cannot be loaded in the pi coding agent.
+
 Tested with omp v19.7.1 on Windows. Works in interactive TUI sessions; headless/RPC modes have no theme picker.
 
 ## License

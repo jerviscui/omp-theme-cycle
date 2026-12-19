@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Cycle oh-my-pi (omp) TUI themes with configurable keyboard shortcuts.",
   "keywords": [
-    "pi-package",
+    "omp-plugin",
+    "omp-extension",
+    "oh-my-pi",
     "theme",
     "theme-switcher",
     "keyboard-shortcut"
